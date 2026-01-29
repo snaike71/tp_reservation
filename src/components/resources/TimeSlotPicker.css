@@ -1,0 +1,85 @@
+.time-slot-picker__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 0.5rem;
+}
+
+.time-slot-picker__slot {
+  padding: 0.75rem 0.5rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.time-slot-picker__slot.available:hover {
+  border-color: #6366f1;
+  background: #f5f3ff;
+}
+
+.time-slot-picker__slot.available.selected {
+  border-color: #6366f1;
+  background: #6366f1;
+}
+
+.time-slot-picker__slot.available.selected .time-slot-picker__time {
+  color: white;
+}
+
+.time-slot-picker__slot.unavailable {
+  background: #f8fafc;
+  border-color: #f1f5f9;
+  cursor: not-allowed;
+}
+
+.time-slot-picker__time {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.time-slot-picker__slot.unavailable .time-slot-picker__time {
+  color: #94a3b8;
+}
+
+.time-slot-picker__reserved {
+  display: block;
+  font-size: 0.7rem;
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+.time-slot-picker__legend {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.time-slot-picker__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.time-slot-picker__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.time-slot-picker__dot.available {
+  background: #dcfce7;
+  border: 2px solid #86efac;
+}
+
+.time-slot-picker__dot.unavailable {
+  background: #f1f5f9;
+  border: 2px solid #e2e8f0;
+}

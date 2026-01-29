@@ -1,0 +1,66 @@
+.reservation-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  transition: all 0.2s;
+}
+
+.reservation-card:hover {
+  border-color: #6366f1;
+}
+
+.reservation-card.cancelled {
+  opacity: 0.6;
+}
+
+.reservation-card__main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.reservation-card__info {
+  flex: 1;
+}
+
+.reservation-card__resource {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0 0 0.25rem;
+}
+
+.reservation-card__title {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin: 0 0 0.5rem;
+}
+
+.reservation-card__datetime {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+.reservation-card__badge {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  border-radius: 20px;
+}
+
+.reservation-card__action {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.reservation-card__action span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6366f1;
+}

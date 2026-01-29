@@ -1,0 +1,41 @@
+.resources-list {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.resources-list__header {
+  margin-bottom: 2rem;
+}
+
+.resources-list__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.25rem;
+}
+
+.resources-list__subtitle {
+  color: #64748b;
+  margin: 0;
+}
+
+.resources-list__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.resources-list__link {
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .resources-list {
+    padding: 1rem;
+  }
+
+  .resources-list__grid {
+    grid-template-columns: 1fr;
+  }
+}

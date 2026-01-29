@@ -1,0 +1,79 @@
+.resource-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.2s;
+}
+
+.resource-card:hover {
+  border-color: #6366f1;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.resource-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.resource-card__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+}
+
+.resource-card__badge {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 20px;
+}
+
+.resource-card__badge--available {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.resource-card__badge--unavailable {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.resource-card__description {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+}
+
+.resource-card__meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.resource-card__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+.resource-card__meta-item svg {
+  color: #6366f1;
+}
+
+.resource-card__action {
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.resource-card__action span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #6366f1;
+}
